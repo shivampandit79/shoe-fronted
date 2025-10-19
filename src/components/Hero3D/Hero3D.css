@@ -1,0 +1,61 @@
+.hero3d {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+  background: linear-gradient(135deg, #000, #111);
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #ff385c;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.hero-text button {
+  margin-top: 25px;
+  background: #ff385c;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-text button:hover {
+  background: #c1273d;
+}
+
+.canvas-container {
+  flex: 1;
+  height: 400px;
+  min-width: 320px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero3d {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  .canvas-container {
+    width: 100%;
+    height: 300px;
+  }
+}

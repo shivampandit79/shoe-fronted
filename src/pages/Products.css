@@ -1,0 +1,94 @@
+/* Products.css - grid of product cards */
+.products-page {
+  padding: 48px 20px;
+  background: #06070a;
+  color: #fff;
+  min-height: calc(100vh - 120px);
+}
+
+.products-page h2 {
+  max-width: 1200px;
+  margin: 0 auto 18px;
+  font-size: 1.9rem;
+  color: #ffd6d9;
+  padding: 0 12px;
+}
+
+.product-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  padding: 12px;
+}
+
+/* single product card */
+.product-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  transition: transform .22s cubic-bezier(.2,.9,.2,1), box-shadow .22s ease;
+  cursor: pointer;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.product-card img {
+  width: 100%;
+  max-width: 220px;
+  object-fit: contain;
+  transform-origin: center;
+  transition: transform .35s ease;
+}
+
+.product-card h3 {
+  font-size: 1.05rem;
+  margin-top: 6px;
+  color: #fff;
+}
+
+.product-card p {
+  color: rgba(255,255,255,0.8);
+  font-weight: 600;
+}
+
+.add-to-cart-btn {
+  margin-top: 8px;
+  background: #111;
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .18s ease, transform .18s ease;
+}
+.add-to-cart-btn:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(90deg,#ff6b6b,#e63946);
+  box-shadow: 0 10px 22px rgba(230,57,70,0.18);
+}
+
+/* hover lift */
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+.product-card:hover img {
+  transform: scale(1.06) rotate(-2deg);
+}
+
+/* Responsive grids */
+@media (max-width: 1024px) {
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .product-grid { grid-template-columns: 1fr; padding: 8px; gap: 14px; }
+  .product-card { padding: 14px; }
+  .product-card img { max-width: 180px; }
+}

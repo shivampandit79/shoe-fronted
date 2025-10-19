@@ -1,0 +1,105 @@
+/* ===== Lottie Banner Container ===== */
+.lottie-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #1a1a1a, #0d0d0d);
+  padding: 80px 60px;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* ===== Text Section ===== */
+.banner-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.banner-text h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ff385c;
+  margin-bottom: 15px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.banner-text p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.5;
+}
+
+.banner-text button {
+  background: #ff385c;
+  color: white;
+  padding: 14px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 6px 15px rgba(255,56,92,0.4);
+}
+
+.banner-text button:hover {
+  background: #c1273d;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(193, 39, 61, 0.6);
+}
+
+/* ===== Lottie / Image Section ===== */
+.banner-lottie {
+  flex: 1;
+  max-width: 450px;
+  height: 450px; /* FIXED height to prevent jumpiness */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(255, 56, 92, 0.3);
+}
+
+.shoe-img {
+  width: 100%;
+  height: 100%; /* FIXED height */
+  object-fit: contain;
+  border-radius: 15px;
+  cursor: grab;
+  user-select: none;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .lottie-banner {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .banner-lottie {
+    max-width: 350px;
+    height: 350px; /* Smaller fixed height on mobile */
+    padding: 15px;
+  }
+
+  .banner-text h2 {
+    font-size: 2rem;
+  }
+
+  .banner-text p {
+    font-size: 1rem;
+  }
+
+  .banner-text button {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}
